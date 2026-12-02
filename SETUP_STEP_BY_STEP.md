@@ -189,4 +189,4 @@ For problems, run `docker compose logs --tail 100 app` (or `sudo docker compose 
 - Before upgrades, back up, then follow the [README update steps](README.md#deployment-one-small-linux-vps).
 - Check Gemini usage and the VPS bill after the first week. Gemini quotas vary by account; Calendar API standard use should remain within the free threshold for a personal bot. [Google publishes the Calendar quota and pricing rules](https://developers.google.com/workspace/calendar/api/guides/quota).
 
-For deeper details, see the [setup and operations guide](docs/GUIDE.md) and [VERIFICATION.md](VERIFICATION.md).
+For deeper details, see the [setup and operations guide](docs/GUIDE.md).

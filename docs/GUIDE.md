@@ -266,4 +266,3 @@ A database dump without the encryption key cannot recover Google tokens; reconne
 
 Recommended next: recurring-merchant review UI, cash reconciliation, dated FX/market providers, liabilities maturity tracking, stronger receipt similarity indexing, durable inbound/reply queue, user-specific preferences for timezone/briefing, provider-health alerts and a representative live evaluation set.
 
-See [VERIFICATION.md](../VERIFICATION.md) for what is covered by automated tests and what needs a live check.
