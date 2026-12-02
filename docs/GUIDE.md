@@ -133,7 +133,7 @@ Change `DATABASE_URL` in your local `.env` to `postgresql+asyncpg://ponke:YOUR_P
 
 Do not run the local app and Compose app simultaneously. The PostgreSQL advisory lock prevents a second Ponke instance on the same database; Telegram also allows only one polling consumer for a token. Do not use multiple Uvicorn workers.
 
-## Tests and acceptance checklist
+## Tests and live checks
 
 ```powershell
 .\.venv\Scripts\python -m pytest -q
@@ -145,7 +145,7 @@ The default suite uses SQLite with foreign keys and mocked APIs, including Gemin
 
 For the same service suite against PostgreSQL, use a **disposable database whose name ends in `_test`**. Apply migrations first, then set `TEST_DATABASE_URL` to that database and run pytest. Fixtures use outer transactions and savepoints to isolate test data. GitHub Actions provisions PostgreSQL 17, runs migrations, migration drift checks, the test suite and a Docker build.
 
-After you supply credentials, run these live checks with small test entries:
+Once your credentials are configured, try these checks with small test entries:
 
 Core checks:
 
